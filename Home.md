@@ -18,7 +18,7 @@ UniConvert is a user-friendly tool that leverages large language models (LLMs) t
 5. Flexible Output Options:  
      - Users can choose to generate a single JSON object, an array of JSON objects (one for each data row), or a customized output based on their specific needs.
 6. API Access:  
-     - Developers can integrate Uni-Convert's functionality into their applications through a well-documented API.
+     - Developers can integrate UniConvert's functionality into their applications through a well-documented API.
 
 ### How it Works:
 
