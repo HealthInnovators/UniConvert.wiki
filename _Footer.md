@@ -1,0 +1,1 @@
+[Health Innovators AI is a Boston based non-profit operating since 2013](https://corp.sec.state.ma.us/CorpWeb/CorpSearch/CorpSummary.aspx?sysvalue=4KOH6zsGX_FsCW2.lHulGUQ8H5uOe64LPyh..7nU6qE-) | [Join us on Discord](https://discord.gg/eVKVcneU)| [Attend our Events](https://www.meetup.com/healthi/) | [Contact](kal@healthiai.org)
