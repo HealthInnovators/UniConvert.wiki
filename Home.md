@@ -1,7 +1,4 @@
 
-![Transform](https://github.com/HealthInnovators/UniConvert/assets/128102577/ad947758-8f40-49ef-9cc7-e227e83a2ee2)
-![Preview](https://github.com/HealthInnovators/UniConvert/assets/128102577/168de13e-c1d6-4660-b89f-76212f2483e3)
-![Upload Data](https://github.com/HealthInnovators/UniConvert/assets/128102577/6813d196-e8f7-4555-9277-a8d2798e73ae)
 Welcome to the UniConvert wiki!
 
 # UniConvert - Data to JSON with Large Language Magic
@@ -77,5 +74,11 @@ UniConvert is a user-friendly tool that leverages large language models (LLMs) t
 2. Developers working with APIs and data integration 
 3. Business users working with reports and customer data
 4. Anyone who needs to convert data from various formats into JSON for further analysis or processing.
+
+### Web User Interface:
+
+![Transform](https://github.com/HealthInnovators/UniConvert/assets/128102577/ad947758-8f40-49ef-9cc7-e227e83a2ee2)
+![Preview](https://github.com/HealthInnovators/UniConvert/assets/128102577/168de13e-c1d6-4660-b89f-76212f2483e3)
+![Upload Data](https://github.com/HealthInnovators/UniConvert/assets/128102577/6813d196-e8f7-4555-9277-a8d2798e73ae)
 
 By leveraging the power of LLMs, UniConvert intends to streamline data transformation, making it faster, easier, and more reliable for users across diverse fields. 
